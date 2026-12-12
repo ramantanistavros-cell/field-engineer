@@ -1,10 +1,10 @@
-// Field Engineer v0.10 — cache only public app shell files.
+// Field Engineer v0.11 — cache only public app shell files.
 'use strict';
-const CACHE='field-engineer-static-v010';
+const CACHE='field-engineer-static-v011';
 const ROOT=new URL(self.registration.scope);
-const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'].map(p=>new URL(p,ROOT).href);
+const FILES=['index.html','app.js','style.css','header-art.webp','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'].map(p=>new URL(p,ROOT).href);
 const INDEX=FILES[0];
-self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})))));});
+self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting();})());});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('field-engineer-static-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});
 self.addEventListener('fetch',event=>{
  const req=event.request;
