@@ -1,0 +1,21 @@
+// Field Engineer v0.9 — cache only public app shell files.
+'use strict';
+const CACHE='field-engineer-static-v09';
+const ROOT=new URL(self.registration.scope);
+const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,ROOT).href);
+const INDEX=FILES[0];
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})))));});
+self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('field-engineer-static-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});
+self.addEventListener('fetch',event=>{
+ const req=event.request;
+ if(req.method!=='GET')return;
+ const url=new URL(req.url);
+ if(url.origin!==ROOT.origin)return;
+ const shellNav=req.mode==='navigate'&&(url.pathname===ROOT.pathname||url.pathname===new URL(INDEX).pathname);
+ if(!shellNav&&!FILES.includes(url.href))return;
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  try{const response=await fetch(req,{cache:'no-cache'});if(response.ok&&!response.redirected&&response.type==='basic'){await cache.put(shellNav?INDEX:url.href,response.clone());}return response;}
+  catch(err){const saved=await cache.match(shellNav?INDEX:url.href);if(saved)return saved;throw err;}
+ })());
+});
