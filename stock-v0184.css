@@ -1,0 +1,45 @@
+
+.fe-tabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+.fe-tabs button{font-size:clamp(10px,2.85vw,13px);padding:6px 0;overflow-wrap:anywhere}
+#stock{background:white;border:1px solid #d5e4e3;border-radius:20px;padding:15px;box-shadow:0 6px 18px #10393d0a}
+#stock [hidden],#stock[hidden]{display:none!important}
+#stock *{box-sizing:border-box;min-width:0}
+#stock .line{display:flex;align-items:center;gap:7px;justify-content:space-between;margin:10px 0}
+#stock .line>*{flex:1}
+#stock button,#stock input,#stock select{font:600 14px system-ui;border-radius:12px;padding:11px 9px;width:100%;margin:0;min-height:44px;border:1px solid #cfdfdf;background:white;color:#10584e;cursor:pointer}
+#stock input,#stock select{font:16px system-ui;color:#12383a;margin-top:4px}
+#stock label{display:block;color:#526970;font:600 13px system-ui;margin:9px 0}
+#stock button.on,#stock button.primary{background:#066b5d;color:white;border-color:#066b5d}
+#stock button:disabled{opacity:.5}
+#stock .summary{background:#073f40;color:white;padding:16px;border-radius:15px;margin-bottom:12px;background-image:linear-gradient(115deg,#073f40,#096d63)}
+#stock .summary small{color:#c3efea;letter-spacing:1px;font-size:10px;margin:0 0 6px}
+#stock .summary p{font-size:13px;margin:7px 0 0;color:#d9f6ec}
+#stock .row{display:grid;grid-template-columns:1fr 22% 22%;gap:3px;text-align:right;align-items:center;border:0;border-bottom:1px solid #e6eeee;border-radius:0;padding:13px 0;color:#163d40;overflow-wrap:anywhere}
+#stock .row>*:first-child{text-align:left}
+#stock .row small{font-weight:500;margin:2px 0}
+#stock button.row:hover{background:#effaf7}
+#stock .labels{font-size:11px;color:#577276}
+#stock .warn{color:#9e4801;background:#fff2dc;border-radius:7px;padding:3px}
+#stock details{margin-top:16px;border-top:1px solid #dae7e8;padding-top:12px;font-size:14px}
+#stock summary{cursor:pointer;font-weight:700}
+#stock output{display:block;font-size:14px;font-weight:600;color:#056054;overflow-wrap:anywhere}
+#stock output:not(:empty),#stock .hint{padding:10px;background:#e6f6f0;border-radius:10px;margin:9px 0;font-size:13px}
+#stock output.bad{background:#ffedeb;color:#992b21}
+#stock article{border-bottom:1px solid #dae7e8;padding:12px 0;font-size:14px;overflow-wrap:anywhere}
+#stock h3{margin:8px 0;font-size:16px}
+
+#stock .row{grid-template-columns:1fr 24% 26%}
+#stock .line .remove{flex:0 0 42px;color:#a23a26}
+#stock textarea{width:100%;font:16px system-ui;padding:10px;border:1px solid #cfdfdf;border-radius:12px;resize:vertical}
+#stock fieldset{margin:10px 0;padding:10px;background:#f2f7f7;border-radius:14px;border:1px solid #d5e4e3}
+#stock img{max-width:100%;max-height:300px;display:block;margin:auto}
+#stock .line .wide{flex:2}#stock small{overflow-wrap:anywhere}
+#stock output{position:sticky;top:68px;z-index:3}
+
+#sAssistant{padding:12px;background:#eff8f5;border:1px solid #cce4dc;border-radius:16px;margin:12px 0}
+#stock #sSpeak{width:18px;height:18px;min-height:0;vertical-align:middle;accent-color:#066b5d}
+#stock #sQuestion{margin:0;font-size:14px}
+#stock #sAssistant button{font-size:13px;padding:8px 4px}
+#sAnswerText{max-height:42vh;overflow:auto;background:white;border-radius:12px;overflow-wrap:anywhere}
+#sAnswerText div{padding:9px;border-bottom:1px solid #e6eeee;font-size:14px}
+#sAnswerText div:first-child{color:#07564f;font-size:17px;font-weight:bold}
