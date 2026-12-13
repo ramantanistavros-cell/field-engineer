@@ -1,8 +1,8 @@
-// Field Engineer v0.17.5 — cache only public app shell files.
+// Field Engineer v0.17.6 — cache only public app shell files.
 'use strict';
-const CACHE='field-engineer-static-v0175';
+const CACHE='field-engineer-static-v0176';
 const ROOT=new URL(self.registration.scope);
-const FILES=['index.html','app-v0175.js','daily-v0175.js','attendance-v0175.js','plan-v0175.js','plan-v0175.css','daily-v0173.css','style-v0152.css','header-art.webp','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'].map(p=>new URL(p,ROOT).href);
+const FILES=['index.html','app-v0175.js','daily-v0175.js','attendance-v0175.js','plan-v0176.js','plan-v0175.css','daily-v0173.css','style-v0152.css','header-art.webp','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'].map(p=>new URL(p,ROOT).href);
 const INDEX=FILES[0];
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting();})());});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('field-engineer-static-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});
