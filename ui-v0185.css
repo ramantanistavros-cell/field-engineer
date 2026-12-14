@@ -90,7 +90,7 @@ main .hero{margin:0 calc(-1 * var(--pad));padding:calc(14px + env(safe-area-inse
 #stock #sMode:empty{display:none}
 #stock #sNav{padding:4px;background:#dfe9ef;border-radius:14px;gap:0;margin-bottom:12px}
 #stock #sNav button{background:transparent;border:none;color:#40586b;font-size:14px;min-height:43px;padding:6px;border-radius:10px}
-#stock #sNav button.on{background:white;color:#005e54;box-shadow:0 2px 5px #102e4215;font-weight:750}
+#stock #sNav button.on{background:white;color:#005e54;box-shadow:0 2px 5px #112e5615;font-weight:750}
 #stock #sList,#stock #sEdit,#stock #sHistory{padding:13px;background:white;border-radius:16px;border:1px solid var(--line)}
 #stock #sAssistant{border:none;background:none;padding:0 0 10px;border-radius:0;margin:0;border-bottom:1px solid #e3ebf0}
 #stock #sAssistant>.line{margin:0}
@@ -115,12 +115,12 @@ main .hero{margin:0 calc(-1 * var(--pad));padding:calc(14px + env(safe-area-inse
 #stock #sEdit input[type=file]{font-size:13px}
 #stock .line button{padding-inline:6px}
 #stock button:disabled{opacity:.6}
-@media(min-width:700px){main{margin:20px auto}.hero,.fe-tabs{border-radius:18px!important}.fe-tabs{bottom:12px;box-shadow:0 4px 24px #102e421f}.saveBar{bottom:calc(var(--nav) + 12px);border-radius:14px 14px 0 0}.dr-panel{padding:20px}}
+@media(min-width:700px){main{margin:20px auto}.hero,.fe-tabs{border-radius:18px!important}.fe-tabs{bottom:12px;box-shadow:0 4px 24px #112e561f}.saveBar{bottom:calc(var(--nav) + 12px);border-radius:14px 14px 0 0}.dr-panel{padding:20px}}
 @media(max-width:365px){#onlinePill{font-size:0;gap:0}#onlinePill:before{width:9px;height:9px}.hero .mark{width:31px}.locationActions button,.quick button{font-size:12px}.saveBar #save{font-size:14px;padding:8px 11px}.saveBar #save:before{display:none}#stock #sList button:not(.row){font-size:13px}.fe-tabs button span{font-size:10px}.fieldHeading h2,.att-title h2,#drDialog>.dr-head h2,#stock .summary h2{font-size:21px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 #stockReview[open]{display:flex;flex-direction:column;max-height:85dvh;padding:0;background:#fff;overflow:hidden;border:0;border-radius:20px;box-shadow:0 12px 64px #0f304847}
 #stockReview>div{padding:16px;overflow-wrap:anywhere}
-#stockReview>div:first-child{background:#102e42;color:white}
+#stockReview>div:first-child{background:#112e56;color:white}
 #stockReview small{color:#8fede1;margin:0 0 5px;font-weight:650;letter-spacing:.6px}
 #stockReview p{margin:5px 0 0}
 #stockReview>div:nth-child(2){overflow:auto;overscroll-behavior:contain;padding:2px 16px}

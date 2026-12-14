@@ -1,0 +1,37 @@
+#pcOpen,#pc button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;width:auto;margin:0;padding:9px 13px;border:0;border-radius:14px;background:#e6f4f1;color:#07564f;font:600 15px/1.35 system-ui;box-shadow:none;text-align:left}
+#pcOpen{width:100%;margin:12px 0;background:white;justify-content:flex-start;border:1px solid #caddde;box-shadow:0 2px 6px #15364408;min-height:50px}
+#pcOpen span{margin-left:auto;background:#d7f6ec;padding:4px 10px;border-radius:20px;font-size:13px}
+#pcOpen svg,#pc svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#pc[open]{display:flex;flex-direction:column;position:fixed;inset:0;margin:auto;background:#f3f8f9;padding:0;border:0;border-radius:22px;max-width:100%;width:620px;height:min(88dvh,870px);max-height:100dvh;color:#163849;overflow:hidden;font:16px/1.55 system-ui;overflow-wrap:anywhere}
+#pc::backdrop{background:#112e5680}
+body:has(#pc[open]){overflow:hidden}
+#pc [hidden]{display:none!important}
+#pc .pcBar,#pcWrite{display:flex;align-items:center;gap:8px;flex:none}
+#pc .pcBar>:first-child{margin-right:auto;min-width:0}
+#pc>.pcBar{background:white;border-bottom:1px solid #dfe9eb;padding:10px 14px}
+#pc small{display:block;color:#546a75;font:12px/1.45 system-ui;margin:0}
+#pc #pcClose{font-size:23px;background:transparent;padding:4px;width:40px}
+#pc #pcNew,#pc #pcPick,#pc #pcCancel{background:transparent;font-size:14px;padding:6px}
+#pcFeed,#pcPanel{flex:1;overflow:auto;overscroll-behavior:contain;padding:16px;min-height:0}
+#pcIntro{margin:5% auto;max-width:420px}
+#pc h2{color:#14394c;font-size:22px;line-height:1.3}
+#pc p{font-size:15px;line-height:1.5;color:#435e69;margin:8px 0 16px}
+#pcIntro button{background:white;border:1px solid #d6e5e6;margin:8px 0;width:100%;justify-content:space-between;padding:13px}
+#pcIntro button:after{content:'';flex:none;width:7px;height:7px;border-top:2px solid #087965;border-right:2px solid #087965;transform:rotate(45deg)}
+#pc .pcMe,#pc .pcAnswer{padding:12px 15px;border-radius:19px;margin:0 0 13px;white-space:pre-wrap}
+#pc .pcMe{width:fit-content;max-width:90%;margin-left:auto;background:#07564f;color:white;border-bottom-right-radius:4px}
+#pc .pcAnswer{background:white;border:1px solid #dbe7e9;border-bottom-left-radius:4px}
+#pc details{color:#07564f;font-size:14px;margin:12px 0 0;border-top:1px solid #deebec;padding:10px 0 0}
+#pc aside,#pcStatus:not(:empty){background:#fff4da;padding:7px 10px;border-radius:10px;color:#764819;font-size:14px;max-height:15dvh;overflow:auto}
+#pc a{display:block;color:#096660;padding:9px 0}
+#pcFooter{padding:0 14px max(10px,env(safe-area-inset-bottom));background:white;border-top:1px solid #dbe7e9}
+#pcWrite{margin-bottom:7px}
+#pcText{min-width:0;flex:1;min-height:48px;padding:12px;margin:0;border:1px solid #c5d6da;border-radius:16px;font:16px/22px system-ui;resize:none}
+#pcWrite button{background:#07564f;color:white;min-width:48px;min-height:48px}
+#pcWrite #pcSend{font-size:23px}
+#pcWrite #pcTalk:not(:has(svg)){background:#a53624}
+#pcPanel:not([hidden]){background:white}
+#pc:has(#pcPanel:not([hidden])) #pcFeed{display:none}
+#pcFiles label{display:flex;align-items:center;gap:12px;border-top:1px solid #deebec;padding:12px 0;font:15px/1.4 system-ui}
+#pcFiles input{width:22px;height:22px;flex:none;accent-color:#07564f}
+@media(max-width:640px){#pc[open]{width:100%;height:var(--pcHeight,100dvh);max-height:100dvh;top:var(--pcTop,0px);bottom:auto;margin-top:0;border-radius:0;padding-top:env(safe-area-inset-top)}#pc .pcBar{gap:4px}#pc>.pcBar{padding:8px 10px}#pc .pcBar button{font-size:13px;padding:8px}}

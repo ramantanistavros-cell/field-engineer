@@ -2,13 +2,13 @@
   "id": "./",
   "name": "Field Engineer",
   "short_name": "Field Engineer",
-  "description": "Καταγραφή εργασιών πεδίου – ιδιωτικός χώρος",
+  "description": "Midnight Pro · Ύδρευση Νέων Επιβατών",
   "lang": "el",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#edf4f5",
-  "theme_color": "#102e42",
+  "background_color": "#091222",
+  "theme_color": "#112e56",
   "icons": [
     {
       "src": "./icon-192.png",
