@@ -1,8 +1,8 @@
-// Field Engineer v0.27.0 — cache only public app shell files.
+// Field Engineer v0.27.1 — cache only public app shell files.
 'use strict';
-const CACHE='field-engineer-static-v0270';
+const CACHE='field-engineer-static-v0271';
 const ROOT=new URL(self.registration.scope);
-const FILES=['index.html','luna.html','luna.webmanifest','midnight-v0270.css','chat-v0270.js','chat-v0200.css','ui-v0185.css','stock-v0270.js','stock-v0184.css','app-v0270.js','daily-v0270.js','attendance-v0200.js','plan-v0270.js','plan-v0175.css','daily-v0173.css','style-v0152.css','header-art.webp','manifest.webmanifest','icon-192-v0270.png','icon-512-v0270.png','icon-maskable-v0270.png'].map(p=>new URL(p,ROOT).href);
+const FILES=['index.html','luna.html','luna.webmanifest','midnight-v0271.css','chat-v0271.js','chat-v0200.css','ui-v0185.css','stock-v0271.js','stock-v0184.css','app-v0271.js','daily-v0271.js','attendance-v0200.js','plan-v0271.js','plan-v0175.css','daily-v0173.css','style-v0152.css','header-art.webp','manifest.webmanifest','icon-192-v0271.png','icon-512-v0271.png','icon-maskable-v0271.png'].map(p=>new URL(p,ROOT).href);
 const INDEX=FILES[0];
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting();})());});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('field-engineer-static-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});

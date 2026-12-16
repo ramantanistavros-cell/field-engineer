@@ -1,5 +1,5 @@
 {
-  "id": "./",
+  "id": "/",
   "name": "Field Engineer",
   "short_name": "Field Engineer",
   "description": "Midnight Pro · Ύδρευση Νέων Επιβατών",
@@ -11,25 +11,25 @@
   "theme_color": "#0b1528",
   "icons": [
     {
-      "src": "./icon-192-v0270.png",
+      "src": "./icon-192-v0271.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512-v0270.png",
+      "src": "./icon-512-v0271.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-maskable-v0270.png",
+      "src": "./icon-maskable-v0271.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "./icon-192-v0270.png",
+      "src": "./icon-192-v0271.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
