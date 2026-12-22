@@ -2,13 +2,13 @@
   "id": "/",
   "name": "Field Engineer",
   "short_name": "Field Engineer",
-  "description": "Midnight Pro · Ύδρευση Νέων Επιβατών",
+  "description": "Atlas · Ύδρευση Νέων Επιβατών",
   "lang": "el",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1528",
-  "theme_color": "#0b1528",
+  "background_color": "#08121f",
+  "theme_color": "#08121f",
   "icons": [
     {
       "src": "./icon-192-v0271.png",
